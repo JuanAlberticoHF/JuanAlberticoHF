@@ -5,10 +5,9 @@ Bienvenido/a, aquí Juan Alberto, desarrollador de aplicaciones. ✨🦾
 - 📅🧠 **Organización/Conocimiento**: `Notion/Obsidian.` 
 - 📍👍 **Otras tecnologias**: `Kotlin/Compose, Flutter/Dart, FireBase, MongoDB, HTML, CSS, JavaScript, Python, Node.js.`
 - 🥇🛒 **Proyecto destacado**: [Funkomania Backend](https://github.com/JuanAlberticoHF/funkomania-backend). E-commerce de Funkos que me permitio aprender Spring Security, JWT, documentación con Swagger UI, contenedores con Docker, aplicar metodología GitFlow.
-- 🌱🤔 **Actualidad**: Centrado en el desarrollo de pruebas automáticas, el aprendizaje de Thymeleaf para el desarrollo de un proyecto de aplicación web con Spring Boot, incorporando la IA en mi aprendizaje y desarrollo, y buscando empresa de practicas para finalizar mi formación.
-- 🔭🤯 **Próximamente**: Desarrollo de un proyecto aplicación web con Spring Boot + Thymeleaf y mejorar en QA.
+- 🌱🤔 **Actualidad**: Centrado en el aprendizaje y desarrollo de pruebas automáticas, incorporando la IA en mis espacios de trabajo, y buscando empresa de practicas para finalizar mi formación.
 
-Mas información sobre mí en mi portafolio [aqui](https://juanalberticohf.github.io/portafolio/) 😉
+Consulta mas información en mi portafolio [aqui](https://juanalberticohf.github.io/portafolio/) 😉
 
 <!--
 **JuanAlberticoHF/JuanAlberticoHF** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
